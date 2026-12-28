@@ -1,0 +1,12 @@
+INKHAVEN Community Fix
+
+This update fixes post ownership checks for signed-in accounts and older local posts,
+persists the Undo-removal item, and adds a platform chooser for sharing posts.
+Pin, archive, restore, remove, reactions, comments, and history remain local to the
+browser's current INKHAVEN data store. They are not yet shared between different
+users/devices. Cross-user community requires a cloud database and authenticated
+server-side post APIs with ownership authorization.
+
+Instagram and TikTok generally do not support arbitrary prefilled web share URLs.
+The app copies the post text and prompts the reader to paste it in those apps.
+X, Facebook and Threads open their supported share/compose URLs where available.
